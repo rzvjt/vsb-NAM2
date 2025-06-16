@@ -1,0 +1,11 @@
+ipykernel
+numpy
+matplotlib
+seaborn
+networkx
+python-igraph
+scipy
+pandas
+joblib
+scikit-learn
+jinja2
